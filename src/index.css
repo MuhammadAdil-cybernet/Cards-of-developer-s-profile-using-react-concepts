@@ -1,0 +1,63 @@
+/* Page styling */
+body {
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+/* Container that holds all profile cards */
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Individual profile card */
+.profile-card {
+  width: 300px;
+  background-color: white;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0px 0px 10px gray;
+}
+
+/* Profile image */
+.profile-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-top: 20px;
+}
+
+/* Developer name */
+.profile-name {
+  margin-top: 15px;
+}
+
+/* Skills list */
+.skills-list {
+  list-style: none;
+  padding: 0;
+}
+
+/* Each skill item */
+.skills-list li {
+  margin: 8px 0;
+}
+
+/* Contact button */
+.contact-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  background-color: green;
+  color: white;
+}
+.contact-button:hover {
+  background-color: #003d7e;
+  color: white;
+}
